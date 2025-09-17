@@ -1,0 +1,156 @@
+@import url("./fonts.css");
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --gray-700: hsl(0, 0%, 20%);
+  --gray-800: hsl(0, 0%, 12%);
+  --gray-900: hsl(0, 0%, 8%);
+
+  --body-bg: var(--gray-900);
+  --card-bg: var(--gray-800);
+
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2.75rem;
+
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+
+li {
+  list-style-type: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--body-bg);
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 300px;
+  width: 100%;
+  padding: var(--spacing-md);
+  background-color: var(--card-bg);
+  color: var(--white);
+  border-radius: 12px;
+}
+
+.profile__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.profile__avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+}
+
+.profile__info-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.profile__name {
+  font-size: var(--font-lg);
+  line-height: 150%;
+  font-weight: 700;
+}
+
+.profile__location {
+  font-size: var(--font-xs);
+  font-weight: 700;
+  font-style: normal;
+  line-height: 150%;
+  color: var(--green);
+}
+
+.profile__bio {
+  font-size: var(--font-sm);
+  line-height: 150%;
+}
+
+.profile__social-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.profile__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background-color: var(--gray-700);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  line-height: 150%;
+  border-radius: 8px;
+  transition: all 0.2s linear;
+  outline: none;
+}
+
+.profile__social-link:hover,
+.profile__social-link:focus-visible {
+  background-color: var(--green);
+  color: var(--gray-700);
+}
+
+@media (min-width: 375px) {
+  .profile__card {
+    max-width: 334px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .profile__card {
+    max-width: 384px;
+    padding: var(--spacing-lg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
